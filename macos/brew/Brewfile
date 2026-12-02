@@ -10,7 +10,6 @@ brew "vim"
 brew "wget"
 
 # Support Mac AppStore in brew
-tap "mas-cli/tap"
 brew "mas"
 
 # Enable autoupdates for brew
@@ -79,14 +78,12 @@ brew "go"
 
 ## C++
 brew "ccache"
-brew "clang-format"
 brew "cmake"
 brew "llvm"
 brew "ninja"
 
 ## dotnet
 brew "dotnet"
-cask "dotnet-sdk"
 
 ## python
 brew "uv"
