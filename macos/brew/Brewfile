@@ -90,6 +90,7 @@ brew "uv"
 
 ## typescript
 brew "bun"
+brew "pnpm"
 
 ## Android
 cask "android-studio"
@@ -119,6 +120,7 @@ brew "MKuckert/homebrew-tap/mcp-commands"
 brew "MKuckert/homebrew-tap/shizo"
 brew "MKuckert/homebrew-tap/question-desk"
 cask "stablyai/orca/orca"
+brew "apm"
 
 # Browser
 cask "firefox"
