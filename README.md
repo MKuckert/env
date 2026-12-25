@@ -19,7 +19,6 @@ Configuration, automation scripts and setup of my personal macOS development mac
 | `.sandbox/`, `run_harness.sh` | [nono](https://nono.sh) sandbox for running an AI agent in this repository |
 | `claude/` | Claude Code status line; `cswap.sh` installs claude-swap |
 | `claude-copilot-proxy/` | Runs Claude Code against GitHub Copilot models |
-| `opencode/` | Global [OpenCode](https://opencode.ai) config |
 | `omlx/` | [oMLX](https://github.com/jundot/omlx) inference server settings |
 | `llama.cpp/` | Build and serve scripts for [llama.cpp](https://github.com/ggml-org/llama.cpp) |
 | `splash/` | Serve script for [splash](https://github.com/incoai/splash) |
@@ -87,7 +86,7 @@ mkdir -p ~/.config/bash_completion.d ~/.ssh ~/.omlx
 find "$(pwd)/dotfiles" -maxdepth 1 -name ".*" -exec ln -sf {} "$HOME" \;
 
 ln -s "$(pwd)/ssh/config" "$(pwd)/ssh/allowed_signers" ~/.ssh/
-ln -s "$(pwd)/direnv" "$(pwd)/opencode" ~/.config/
+ln -s "$(pwd)/direnv" "$(pwd)/lazydocker" ~/.config/
 ln -s "$(pwd)/omlx/settings.json" ~/.omlx/
 ln -s "$(pwd)/colima" ~/.colima
 ```
@@ -120,7 +119,7 @@ The `lazydocker` alias runs lazydocker in a container. On ARM, [build the image 
 ./run_harness.sh [ARGS...]
 ```
 
-Runs the command set in `.sandbox/defaults.sh` inside a nono sandbox, with this repository as the workspace. The first run copies `.sandbox/profile.template.json` to `profile.json` (ignored by git) for local changes. `.sandbox/hooks/` starts and stops the web search MCP gateway on port 12100.
+Runs the command set in `.sandbox/defaults.sh` inside a nono sandbox, with this repository as the workspace. It is still set to `opencode`, which the `Brewfile` no longer installs. The first run copies `.sandbox/profile.template.json` to `profile.json` (ignored by git) for local changes. `.sandbox/hooks/` starts and stops the web search MCP gateway on port 12100.
 
 ### Local LLMs
 
