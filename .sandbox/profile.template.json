@@ -3,7 +3,7 @@
   "extends": ["nolabs-ai/opencode-v1", "nolabs-ai/pi"],
   "meta": {
     "name": "env",
-    "version": "5"
+    "version": "6"
   },
   "workdir": {
     "access": "readwrite"
@@ -17,10 +17,10 @@
       "~/.gitconfig-agents",
       "~/.gitignore",
       "~/.bashrc",
-      "~/.bashprofile"
+      "~/.bash_profile"
     ],
     "read": ["~/.config/gh", "~/.CFUserTextEncoding"],
-    "bypass_protection": ["~/.bashrc", "~/.bashprofile"]
+    "bypass_protection": ["~/.bashrc", "~/.bash_profile"]
   },
   "network": {
     "allow_domain": ["localhost", "github.com"],
