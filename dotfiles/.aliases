@@ -3,7 +3,7 @@
 alias STARTUP="~/.startup"
 
 # env infos
-alias PORTS="echo OLLAMA=$OLLAMA_PORT; echo OMLX=$OMLX_PORT; echo LLAMA_ARG=$LLAMA_ARG_PORT; echo MTPLX=$MTPLX_PORT; echo MANIFEST=$MANIFEST_PORT; echo MLXLM=$MLXLM_PORT; echo APFEL=$APFEL_PORT"
+alias PORTS="echo OMLX=$OMLX_PORT; echo LLAMA_ARG=$LLAMA_ARG_PORT; echo MANIFEST=$MANIFEST_PORT; echo APFEL=$APFEL_PORT"
 
 # Easier navigation: .., ..., ...., ....., ~ and -
 alias ..="cd .."
@@ -33,7 +33,7 @@ alias egrep='egrep --color=auto'
 alias brew_bundle="brew bundle -v --file ~/env/macos/brew/Brewfile"
 
 # lazydocker
-alias lazydocker="docker run --rm -it --cpus 1 --memory 300Mb -v /var/run/docker.sock:/var/run/docker.sock -v $HOME.config/lazydocker/:/.config/jesseduffield/lazydocker lazyteam/lazydocker"
+alias lazydocker="docker run --rm -it --cpus 1 --memory 300Mb -v /var/run/docker.sock:/var/run/docker.sock -v $HOME/.config/lazydocker/:/.config/jesseduffield/lazydocker lazyteam/lazydocker"
 
 # enforce emoji toolbar restart on macos
 alias killemojipalette="killall -9 CharacterPaletteIM com.apple.CharacterPicker.FileService TextInputMenuAgent"

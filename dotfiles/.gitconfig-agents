@@ -4,6 +4,12 @@
 #  > GIT_CONFIG_GLOBAL=~/.gitconfig-agents
 [user]
 	name = Martin Kuckert (via Agent Harness)
+[includeIf "gitdir:~/repos/"]
+  path = ~/.gitconfig-private
+[includeIf "gitdir:~/repos/bcc/"]
+  path = ~/.gitconfig-work
+[includeIf "gitdir:~/repos/ai-coe/"]
+  path = ~/.gitconfig-work
 [includeIf "gitdir:~/work/"]
   path = ~/.gitconfig-work
 [includeIf "gitdir:~/private/"]

@@ -20,7 +20,7 @@ shopt -s globstar
 
 # Add tab completion for many Bash commands
 [[ -r "$(brew --prefix)/etc/profile.d/bash_completion.sh" ]] && . "$(brew --prefix)/etc/profile.d/bash_completion.sh"
-for file in ~/.config/bash_completion.d; do
+for file in ~/.config/bash_completion.d/*; do
 	[ -r "$file" ] && [ -f "$file" ] && source "$file";
 done;
 
